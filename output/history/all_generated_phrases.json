@@ -26711,7 +26711,28 @@
       "transliteration": "Ku-merwch anadl da-wel, yna se-fyll yn dal",
       "category": "Balance",
       "generated_at": "2026-11-29T11:18:52.184538"
+    },
+    {
+      "english": "Ask how they are, in Welsh.",
+      "welsh": "Siarad, sut wyt ti?",
+      "transliteration": "Siarad, sut wyt ti?",
+      "category": "Education",
+      "generated_at": "2026-11-29T18:29:02.622197"
+    },
+    {
+      "english": "Say hello, then greet again tomorrow.",
+      "welsh": "Dywedwch helo, yfory eto.",
+      "transliteration": "Dywedwch helo, yfory eto.",
+      "category": "Education",
+      "generated_at": "2026-11-29T18:29:02.622212"
+    },
+    {
+      "english": "Practice one verb, then use it.",
+      "welsh": "Ymarfer un ferf, yna ei ddefnyddio.",
+      "transliteration": "Ymarfer un ferf, yna ei ddefnyddio.",
+      "category": "Education",
+      "generated_at": "2026-11-29T18:29:02.622213"
     }
   ],
-  "last_updated": "2026-11-29T11:18:52.184540"
+  "last_updated": "2026-11-29T18:29:02.622215"
 }
