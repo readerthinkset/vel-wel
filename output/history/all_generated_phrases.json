@@ -26669,7 +26669,28 @@
       "transliteration": "Rho cynnig ar y Gymraeg nawr, peidiwch â phryni.",
       "category": "Purpose",
       "generated_at": "2026-11-28T17:56:13.285149"
+    },
+    {
+      "english": "When storms pass, the village smiles.",
+      "welsh": "Pan fydd stormydd yn cilio, mae'r pentref yn gwenu.",
+      "transliteration": "Pan fydd stormydd yn cilio, mae'r pentref yn gwenu",
+      "category": "Culture",
+      "generated_at": "2026-11-29T02:49:10.965800"
+    },
+    {
+      "english": "At the pub, we trade friendly jokes.",
+      "welsh": "Yn y dafarn, rydym yn cyfnewid jôcs cyfeillgar.",
+      "transliteration": "Yn y da farn, rydym yn cyfnewid jo cs k y feillgar",
+      "category": "Culture",
+      "generated_at": "2026-11-29T02:49:10.965813"
+    },
+    {
+      "english": "I love hearing Welsh in everyday talk.",
+      "welsh": "Rwy'n caru clywed Cymraeg mewn sgwrs bob dydd.",
+      "transliteration": "Rwy'n caru clywed cymraeg mewn sgwars bob dydd",
+      "category": "Culture",
+      "generated_at": "2026-11-29T02:49:10.965815"
     }
   ],
-  "last_updated": "2026-11-28T17:56:13.285150"
+  "last_updated": "2026-11-29T02:49:10.965816"
 }
