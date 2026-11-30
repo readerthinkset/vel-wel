@@ -26774,7 +26774,28 @@
       "transliteration": "Gadewch i'ch llygaid orffwys am eiliad.",
       "category": "Mindfulness",
       "generated_at": "2026-11-30T12:45:34.616867"
+    },
+    {
+      "english": "Thank you, that really helped me.",
+      "welsh": "Diolch, roedd hynny wir yn fy helpu.",
+      "transliteration": "Diolch, roedd hynny wir yn fy helpu",
+      "category": "Gratitude",
+      "generated_at": "2026-11-30T23:05:48.567236"
+    },
+    {
+      "english": "Thanks for being so kind today.",
+      "welsh": "Diolch am fod mor garedig heddiw.",
+      "transliteration": "Diolch am fod mor garedig heddiw",
+      "category": "Gratitude",
+      "generated_at": "2026-11-30T23:05:48.567249"
+    },
+    {
+      "english": "I’m grateful for your time and care.",
+      "welsh": "Rwy’n ddiolchgar am dy amser a’th ofal.",
+      "transliteration": "Rwy’n ddiolchgar am dy amser a’th ofal",
+      "category": "Gratitude",
+      "generated_at": "2026-11-30T23:05:48.567251"
     }
   ],
-  "last_updated": "2026-11-30T12:45:34.616869"
+  "last_updated": "2026-11-30T23:05:48.567253"
 }
