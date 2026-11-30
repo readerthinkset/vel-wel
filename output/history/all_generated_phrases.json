@@ -26732,7 +26732,28 @@
       "transliteration": "Ymarfer un ferf, yna ei ddefnyddio.",
       "category": "Education",
       "generated_at": "2026-11-29T18:29:02.622213"
+    },
+    {
+      "english": "Say it softly, then say it again.",
+      "welsh": "Siarada'n feddal, yna eto.",
+      "transliteration": "Shia-rad-an fedd-al, yna eto",
+      "category": "Growth",
+      "generated_at": "2026-11-30T03:09:26.971948"
+    },
+    {
+      "english": "Use Welsh today, even for one sentence.",
+      "welsh": "Defnyddia'r Gymraeg heddiw, hyd yn oed am un frawddeg.",
+      "transliteration": "Defnyddia'r Gymraeg heddiww, hyd yn oed am un frawddeg",
+      "category": "Growth",
+      "generated_at": "2026-11-30T03:09:26.971961"
+    },
+    {
+      "english": "Ask why, and you’ll understand faster.",
+      "welsh": "Gofyn 'pam, a byddi'n deall yn gyflymach.",
+      "transliteration": "Gofyn pam, a byddi'n deall yn gyflymach",
+      "category": "Growth",
+      "generated_at": "2026-11-30T03:09:26.971963"
     }
   ],
-  "last_updated": "2026-11-29T18:29:02.622215"
+  "last_updated": "2026-11-30T03:09:26.971965"
 }
