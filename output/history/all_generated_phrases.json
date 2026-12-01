@@ -26816,7 +26816,28 @@
       "transliteration": "Bore da, cael diwrnod gwych.",
       "category": "Shopping",
       "generated_at": "2026-12-01T10:25:52.247327"
+    },
+    {
+      "english": "Six years, growing roots in the garden.",
+      "welsh": "Chwe blynedd, yn tyfu gwreiddiau yn yr ardd.",
+      "transliteration": "Khwe buenid, yn tyfu gwreiddiau yn yr ardd",
+      "category": "Numbers",
+      "generated_at": "2026-12-01T20:15:24.946140"
+    },
+    {
+      "english": "Seven nights, the stars keep watching me.",
+      "welsh": "Saith noson, mae'r sêr yn dal i edrych.",
+      "transliteration": "Sai'th noson, mae'r ser yn dal i edrych",
+      "category": "Numbers",
+      "generated_at": "2026-12-01T20:15:24.946154"
+    },
+    {
+      "english": "Eight fingers, counting coins by hand.",
+      "welsh": "Wyth bys, yn cyfrif darnau arian â llaw.",
+      "transliteration": "Wyth piis, yn cyfrif darnau arian a llaw",
+      "category": "Numbers",
+      "generated_at": "2026-12-01T20:15:24.946157"
     }
   ],
-  "last_updated": "2026-12-01T10:25:52.247329"
+  "last_updated": "2026-12-01T20:15:24.946159"
 }
