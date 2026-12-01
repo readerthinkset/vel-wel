@@ -26795,7 +26795,28 @@
       "transliteration": "Rwy’n ddiolchgar am dy amser a’th ofal",
       "category": "Gratitude",
       "generated_at": "2026-11-30T23:05:48.567251"
+    },
+    {
+      "english": "Hello, nice to meet you.",
+      "welsh": "Helo, pleser eich cyfarfod.",
+      "transliteration": "Helo, plesser ych kyfarfod.",
+      "category": "Shopping",
+      "generated_at": "2026-12-01T10:25:52.247309"
+    },
+    {
+      "english": "Thank you very much.",
+      "welsh": "Diolch yn fawr iawn.",
+      "transliteration": "Diolch yn fawr iawn.",
+      "category": "Shopping",
+      "generated_at": "2026-12-01T10:25:52.247325"
+    },
+    {
+      "english": "Good morning, have a great day.",
+      "welsh": "Bore da, cael diwrnod gwych.",
+      "transliteration": "Bore da, cael diwrnod gwych.",
+      "category": "Shopping",
+      "generated_at": "2026-12-01T10:25:52.247327"
     }
   ],
-  "last_updated": "2026-11-30T23:05:48.567253"
+  "last_updated": "2026-12-01T10:25:52.247329"
 }
