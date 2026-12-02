@@ -26837,7 +26837,28 @@
       "transliteration": "Wyth piis, yn cyfrif darnau arian a llaw",
       "category": "Numbers",
       "generated_at": "2026-12-01T20:15:24.946157"
+    },
+    {
+      "english": "Hope is here, right now, with you.",
+      "welsh": "Mae gobaith yma, nawr, gyda ti.",
+      "transliteration": "May gobaith yma, naw, gyda ti.",
+      "category": "Hope",
+      "generated_at": "2026-12-02T07:31:38.325698"
+    },
+    {
+      "english": "Take heart, things can still turn.",
+      "welsh": "Cymer dy galon, gall pethau newid.",
+      "transliteration": "Kym-er dy galon, gall pethau newid.",
+      "category": "Hope",
+      "generated_at": "2026-12-02T07:31:38.325715"
+    },
+    {
+      "english": "Keep going, your future is listening.",
+      "welsh": "Parha, mae dy ddyfodol yn gwrando.",
+      "transliteration": "Para-ha, mae dy ddyfodol yn gwrando.",
+      "category": "Hope",
+      "generated_at": "2026-12-02T07:31:38.325716"
     }
   ],
-  "last_updated": "2026-12-01T20:15:24.946159"
+  "last_updated": "2026-12-02T07:31:38.325718"
 }
