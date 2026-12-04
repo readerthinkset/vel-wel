@@ -26942,7 +26942,28 @@
       "transliteration": "Da iawn, anadlwch i mewn, arhoswch yn gadarn.",
       "category": "Success",
       "generated_at": "2026-12-03T22:17:37.804536"
+    },
+    {
+      "english": "Pause, then choose your next words.",
+      "welsh": "Tawelwch, yna dewiswch eich geiriau nesaf.",
+      "transliteration": "TAW-yellwch, ynna dewiswch eich GEIR-yau nesaf",
+      "category": "Patience",
+      "generated_at": "2026-12-04T03:48:02.636820"
+    },
+    {
+      "english": "You’ve got time, don’t force it.",
+      "welsh": "Mae amser gennych, peidiwch â gorfodi.",
+      "transliteration": "MAE A-mser gennych, PEI-diach â gor-FOD-i",
+      "category": "Patience",
+      "generated_at": "2026-12-04T03:48:02.636833"
+    },
+    {
+      "english": "Keep going gently, step by step.",
+      "welsh": "Parhewch yn dyner, cam wrth gam.",
+      "transliteration": "Pa-RHE-with yn dy-ner, cam wrth cam",
+      "category": "Patience",
+      "generated_at": "2026-12-04T03:48:02.636834"
     }
   ],
-  "last_updated": "2026-12-03T22:17:37.804537"
+  "last_updated": "2026-12-04T03:48:02.636836"
 }
