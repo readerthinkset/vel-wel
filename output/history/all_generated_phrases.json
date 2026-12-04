@@ -26963,7 +26963,28 @@
       "transliteration": "Pa-RHE-with yn dy-ner, cam wrth cam",
       "category": "Patience",
       "generated_at": "2026-12-04T03:48:02.636834"
+    },
+    {
+      "english": "My hand feels cold right now.",
+      "welsh": "Mae fy llaw yn teimlo'n oer nawr.",
+      "transliteration": "Mae fy llaw yn teimlo'n oer nawr.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-04T10:57:26.929407"
+    },
+    {
+      "english": "Your thumb keeps getting in the way.",
+      "welsh": "Mae dy fawd yn mynd yn y ffordd bob amser.",
+      "transliteration": "Mae dy fawd yn mynd yn y ffordd bob amser.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-04T10:57:26.929423"
+    },
+    {
+      "english": "I can’t stop rubbing my wrist.",
+      "welsh": "Dwi ddim yn gallu peidio â rhwbio fy arddwrn.",
+      "transliteration": "Dwi ddim yn gallu peidio â rhwbio fy arddwrn.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-04T10:57:26.929424"
     }
   ],
-  "last_updated": "2026-12-04T03:48:02.636836"
+  "last_updated": "2026-12-04T10:57:26.929426"
 }
