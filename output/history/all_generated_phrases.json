@@ -26984,7 +26984,28 @@
       "transliteration": "Dwi ddim yn gallu peidio â rhwbio fy arddwrn.",
       "category": "Body Parts",
       "generated_at": "2026-12-04T10:57:26.929424"
+    },
+    {
+      "english": "Hope you feel better, today.",
+      "welsh": "Gobeithio y byddi di'n teimlo'n well heddiw.",
+      "transliteration": "Go-beithio y byddi di'n teimlo'n well heddiw.",
+      "category": "Kindness",
+      "generated_at": "2026-12-04T18:39:23.875633"
+    },
+    {
+      "english": "You’re not alone, I promise.",
+      "welsh": "Nid wyt ti ar dy ben dy hun, rwy'n ei addo.",
+      "transliteration": "Nid wyt ti ar dy ben dy hun, rwy'n ei addo.",
+      "category": "Kindness",
+      "generated_at": "2026-12-04T18:39:23.875645"
+    },
+    {
+      "english": "No rush, take your time.",
+      "welsh": "Dim brys, cymer dy amser.",
+      "transliteration": "Dim brys, cymer dy amser.",
+      "category": "Kindness",
+      "generated_at": "2026-12-04T18:39:23.875647"
     }
   ],
-  "last_updated": "2026-12-04T10:57:26.929426"
+  "last_updated": "2026-12-04T18:39:23.875648"
 }
