@@ -27005,7 +27005,28 @@
       "transliteration": "Dim brys, cymer dy amser.",
       "category": "Kindness",
       "generated_at": "2026-12-04T18:39:23.875647"
+    },
+    {
+      "english": "I can do this, step by step.",
+      "welsh": "Gallaf wneud hyn, cam wrth gam.",
+      "transliteration": "Gallaf wneud hyn, cam wrth gam.",
+      "category": "Strength",
+      "generated_at": "2026-12-05T03:21:35.181371"
+    },
+    {
+      "english": "You’ve got this, keep going, now.",
+      "welsh": "Mae gen ti hwn, daliwch ati, nawr.",
+      "transliteration": "Mae gen ti hwn, daliwch ati, nawr.",
+      "category": "Strength",
+      "generated_at": "2026-12-05T03:21:35.181384"
+    },
+    {
+      "english": "Stay calm, your strength will return.",
+      "welsh": "Arhoswch yn ddigynnwrf, bydd eich nerth yn dychwelyd.",
+      "transliteration": "Arhoswch yn ddigynnwrf, bydd eich nerth yn dychwelyd.",
+      "category": "Strength",
+      "generated_at": "2026-12-05T03:21:35.181386"
     }
   ],
-  "last_updated": "2026-12-04T18:39:23.875648"
+  "last_updated": "2026-12-05T03:21:35.181388"
 }
