@@ -27026,7 +27026,28 @@
       "transliteration": "Arhoswch yn ddigynnwrf, bydd eich nerth yn dychwelyd.",
       "category": "Strength",
       "generated_at": "2026-12-05T03:21:35.181386"
+    },
+    {
+      "english": "Can I have some bread, please?",
+      "welsh": "Ga i gael rhywfaint o fara, os gwelwch yn dda?",
+      "transliteration": "Gai gael rhywfaint o bara, os gwelwch yn dda?",
+      "category": "Food",
+      "generated_at": "2026-12-05T11:24:31.598991"
+    },
+    {
+      "english": "This tea is perfect with cake.",
+      "welsh": "Mae'r te yma'n berffaith gyda'r gacen.",
+      "transliteration": "Mae'r te yma'n berffaith gyda'r gacen.",
+      "category": "Food",
+      "generated_at": "2026-12-05T11:24:31.599006"
+    },
+    {
+      "english": "I’ll take a bowl of soup.",
+      "welsh": "Cymeraf bowlen o gawl.",
+      "transliteration": "Cymeraf bowlen o gawl.",
+      "category": "Food",
+      "generated_at": "2026-12-05T11:24:31.599008"
     }
   ],
-  "last_updated": "2026-12-05T03:21:35.181388"
+  "last_updated": "2026-12-05T11:24:31.599009"
 }
