@@ -27047,7 +27047,28 @@
       "transliteration": "Cymeraf bowlen o gawl.",
       "category": "Food",
       "generated_at": "2026-12-05T11:24:31.599008"
+    },
+    {
+      "english": "Tighten the budget, then breathe easier.",
+      "welsh": "Tynhau'r gyllideb, yna anadla'n haws.",
+      "transliteration": "TYnhaur gyllideb, yna anadla'n haws",
+      "category": "Finance",
+      "generated_at": "2026-12-05T18:36:34.238421"
+    },
+    {
+      "english": "Watch your spending, it's easy to slip.",
+      "welsh": "Gwyliwch eich gwariant, mae'n hawdd llithro.",
+      "transliteration": "GWylioch eich gwariant, mae'n hawdd llithro",
+      "category": "Finance",
+      "generated_at": "2026-12-05T18:36:34.238436"
+    },
+    {
+      "english": "Set money aside for rainy days.",
+      "welsh": "Rho arian o'r neilltu ar gyfer glaw.",
+      "transliteration": "Rho arian o'r neilltu ar gyfer glaw",
+      "category": "Finance",
+      "generated_at": "2026-12-05T18:36:34.238437"
     }
   ],
-  "last_updated": "2026-12-05T11:24:31.599009"
+  "last_updated": "2026-12-05T18:36:34.238439"
 }
