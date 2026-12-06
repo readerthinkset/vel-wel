@@ -27110,7 +27110,28 @@
       "transliteration": "Mae fy gwe-neb yn ym-la-si-o, a dwi'n gwe-no",
       "category": "Joy",
       "generated_at": "2026-12-06T11:15:36.378298"
+    },
+    {
+      "english": "Play that melody, nice and clear.",
+      "welsh": "Chwarae'r alaw, yn glir iawn.",
+      "transliteration": "Chwarae'r alaw, yn glir iawn",
+      "category": "Music",
+      "generated_at": "2026-12-06T18:29:19.518178"
+    },
+    {
+      "english": "I can hear the choir lifting.",
+      "welsh": "Rwy'n clywed y côr yn codi.",
+      "transliteration": "Rwy'n clywed y côr yn codi",
+      "category": "Music",
+      "generated_at": "2026-12-06T18:29:19.518191"
+    },
+    {
+      "english": "The bass hits, then fades smoothly.",
+      "welsh": "Mae'r bas yn taro, ac yn pylu'n esmwyth.",
+      "transliteration": "Mae'r bas yn taro, ac yn pylu'n esmwyth",
+      "category": "Music",
+      "generated_at": "2026-12-06T18:29:19.518193"
     }
   ],
-  "last_updated": "2026-12-06T11:15:36.378300"
+  "last_updated": "2026-12-06T18:29:19.518195"
 }
