@@ -27068,7 +27068,28 @@
       "transliteration": "Rho arian o'r neilltu ar gyfer glaw",
       "category": "Finance",
       "generated_at": "2026-12-05T18:36:34.238437"
+    },
+    {
+      "english": "Hello, it’s great to meet you.",
+      "welsh": "Helo, mae’n wych cyfarfod â chi.",
+      "transliteration": "HEH-lo, mae'n WITCH cyfarfod a chi.",
+      "category": "Greetings",
+      "generated_at": "2026-12-06T02:58:58.950425"
+    },
+    {
+      "english": "Hi there, welcome to our home.",
+      "welsh": "Helo yno, croeso i’n cartref.",
+      "transliteration": "HEH-lo YN-o, kroesoi'n CARTREF.",
+      "category": "Greetings",
+      "generated_at": "2026-12-06T02:58:58.950436"
+    },
+    {
+      "english": "Good to have you here, really.",
+      "welsh": "Da iawn i chi fod yma.",
+      "transliteration": "DA iawn i chi bod YMA.",
+      "category": "Greetings",
+      "generated_at": "2026-12-06T02:58:58.950438"
     }
   ],
-  "last_updated": "2026-12-05T18:36:34.238439"
+  "last_updated": "2026-12-06T02:58:58.950440"
 }
