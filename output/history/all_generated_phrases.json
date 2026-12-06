@@ -27089,7 +27089,28 @@
       "transliteration": "DA iawn i chi bod YMA.",
       "category": "Greetings",
       "generated_at": "2026-12-06T02:58:58.950438"
+    },
+    {
+      "english": "Joy takes over, and I grin.",
+      "welsh": "Mae llawenydd yn cymryd drosodd, a dwi'n gwenu.",
+      "transliteration": "Mae la-wan-e-dd yn cymryd drosodd, a dwi'n gwe-no",
+      "category": "Joy",
+      "generated_at": "2026-12-06T11:15:36.378284"
+    },
+    {
+      "english": "I breathe out, feeling bright inside.",
+      "welsh": "Dw i'n anadlu allan, a mae'n disglair ynof.",
+      "transliteration": "Dw i'n a-na-dlu al-laun, a mae'n dis-glair in-of",
+      "category": "Joy",
+      "generated_at": "2026-12-06T11:15:36.378296"
+    },
+    {
+      "english": "My face relaxes, and I smile.",
+      "welsh": "Mae fy wyneb yn ymlacio, a dwi'n gwenu.",
+      "transliteration": "Mae fy gwe-neb yn ym-la-si-o, a dwi'n gwe-no",
+      "category": "Joy",
+      "generated_at": "2026-12-06T11:15:36.378298"
     }
   ],
-  "last_updated": "2026-12-06T02:58:58.950440"
+  "last_updated": "2026-12-06T11:15:36.378300"
 }
