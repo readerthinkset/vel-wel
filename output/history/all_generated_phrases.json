@@ -27152,7 +27152,28 @@
       "transliteration": "Rwy’n ffodus dy fod ti yma",
       "category": "Friendship",
       "generated_at": "2026-12-07T03:00:23.396579"
+    },
+    {
+      "english": "Call for help, something’s seriously wrong.",
+      "welsh": "Galwch am help, mae rhywbeth o’i le difrifol.",
+      "transliteration": "Galwch am help, mae rhywbeth o'i le difrifol.",
+      "category": "Emergency",
+      "generated_at": "2026-12-07T12:30:14.863086"
+    },
+    {
+      "english": "I’ve been cut, it’s bleeding a lot.",
+      "welsh": "Rwy’n cael ei dorri, mae’n gwaedu’n helaeth.",
+      "transliteration": "Rwy’n cael ei torri, mae’n gwaedu'n helaeth.",
+      "category": "Emergency",
+      "generated_at": "2026-12-07T12:30:14.863099"
+    },
+    {
+      "english": "Stop the bleeding, press firmly here.",
+      "welsh": "Rhowch bwysau i atal y gwaedu, yma.",
+      "transliteration": "Rhowch bwysaui atal y gwaedu, yma.",
+      "category": "Emergency",
+      "generated_at": "2026-12-07T12:30:14.863103"
     }
   ],
-  "last_updated": "2026-12-07T03:00:23.396581"
+  "last_updated": "2026-12-07T12:30:14.863105"
 }
