@@ -27236,7 +27236,28 @@
       "transliteration": "Mae sion corn yn dod, cadwch y goleuadau ymlaen",
       "category": "Holidays",
       "generated_at": "2026-12-08T13:51:44.937093"
+    },
+    {
+      "english": "A bluebird lands, then sings softly.",
+      "welsh": "Mae glas y dorlan yn glanio, yna canu’n feddal.",
+      "transliteration": "May glas y dorlan yn glan-io, yna canu'n feddal",
+      "category": "Animals",
+      "generated_at": "2026-12-08T21:43:02.739568"
+    },
+    {
+      "english": "A seal basks, warm in the sun.",
+      "welsh": "Mae sêl yn gorwedd yn yr haul cynnes.",
+      "transliteration": "May sel yn gorwedd yn yr haul cynnes",
+      "category": "Animals",
+      "generated_at": "2026-12-08T21:43:02.739580"
+    },
+    {
+      "english": "A lamb wanders off, then looks back.",
+      "welsh": "Mae oen bach yn crwydro, yna’n edrych yn ôl.",
+      "transliteration": "May oen bach yn crwydro, yna'n edrych yn ôl",
+      "category": "Animals",
+      "generated_at": "2026-12-08T21:43:02.739581"
     }
   ],
-  "last_updated": "2026-12-08T13:51:44.937096"
+  "last_updated": "2026-12-08T21:43:02.739583"
 }
