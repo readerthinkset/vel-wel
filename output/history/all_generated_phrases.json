@@ -27194,7 +27194,28 @@
       "transliteration": "Mae hynny’n glir, rwyt ti’n gwella’n gyflym.",
       "category": "Confidence",
       "generated_at": "2026-12-07T23:58:14.391544"
+    },
+    {
+      "english": "I open my eyes, and smile.",
+      "welsh": "Rwy'n agor fy llygaid, ac yn gwenu.",
+      "transliteration": "Rwy’n agor fy llygaid, ac yn gwenu.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-08T07:26:20.208911"
+    },
+    {
+      "english": "I grab my phone, then check messages.",
+      "welsh": "Rwy'n gafael yn fy ffôn, ac yn gwirio negeseuon.",
+      "transliteration": "Rwy’n gafael yn fy ffôn, ac yn gwirio negeseuon.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-08T07:26:20.208927"
+    },
+    {
+      "english": "I drink some water, before coffee.",
+      "welsh": "Rwy'n yfed rhywfaint o ddŵr, cyn coffi.",
+      "transliteration": "Rwy’n yfed rhywfaint o ddŵr, cyn coffi.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-08T07:26:20.208928"
     }
   ],
-  "last_updated": "2026-12-07T23:58:14.391546"
+  "last_updated": "2026-12-08T07:26:20.208930"
 }
