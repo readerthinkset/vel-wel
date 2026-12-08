@@ -27215,7 +27215,28 @@
       "transliteration": "Rwy’n yfed rhywfaint o ddŵr, cyn coffi.",
       "category": "Daily Routine",
       "generated_at": "2026-12-08T07:26:20.208928"
+    },
+    {
+      "english": "Happy holidays, diolch am y gwyliau.",
+      "welsh": "Gwyliau hapus, diolch am y gwyliau.",
+      "transliteration": "Gwyliau hapus, diolch am y gwyliau",
+      "category": "Holidays",
+      "generated_at": "2026-12-08T13:51:44.937069"
+    },
+    {
+      "english": "Let’s eat together, right after Mass.",
+      "welsh": "Bwyta gyda’n gilydd, yn syth ar ôl y Màs.",
+      "transliteration": "Bwyta gyda’n gilydd, yn syth ar ôl y màs",
+      "category": "Holidays",
+      "generated_at": "2026-12-08T13:51:44.937091"
+    },
+    {
+      "english": "Santa’s coming, keep the lights on.",
+      "welsh": "Mae Siôn Corn yn dod, cadwch y goleuadau ymlaen.",
+      "transliteration": "Mae sion corn yn dod, cadwch y goleuadau ymlaen",
+      "category": "Holidays",
+      "generated_at": "2026-12-08T13:51:44.937093"
     }
   ],
-  "last_updated": "2026-12-08T07:26:20.208930"
+  "last_updated": "2026-12-08T13:51:44.937096"
 }
