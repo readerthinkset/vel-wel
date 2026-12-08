@@ -27173,7 +27173,28 @@
       "transliteration": "Rhowch bwysaui atal y gwaedu, yma.",
       "category": "Emergency",
       "generated_at": "2026-12-07T12:30:14.863103"
+    },
+    {
+      "english": "You’ve got it, keep going gently.",
+      "welsh": "Mae’n mynd yn dda, daliwch ati.",
+      "transliteration": "Mae’n mynd yn dda, daliwch ati.",
+      "category": "Confidence",
+      "generated_at": "2026-12-07T23:58:14.391522"
+    },
+    {
+      "english": "Nice try—say it once more, please.",
+      "welsh": "Da iawn—dywed eto, os gwelwch yn dda.",
+      "transliteration": "Da iawn—dywed eto, os gwelwch yn dda.",
+      "category": "Confidence",
+      "generated_at": "2026-12-07T23:58:14.391541"
+    },
+    {
+      "english": "That sounds clear, you’re improving fast.",
+      "welsh": "Mae hynny’n glir, rwyt ti’n gwella’n gyflym.",
+      "transliteration": "Mae hynny’n glir, rwyt ti’n gwella’n gyflym.",
+      "category": "Confidence",
+      "generated_at": "2026-12-07T23:58:14.391544"
     }
   ],
-  "last_updated": "2026-12-07T12:30:14.863105"
+  "last_updated": "2026-12-07T23:58:14.391546"
 }
