@@ -27320,7 +27320,28 @@
       "transliteration": "Ymddiheuraf, doeddwn i ddim yn ceisio ymyrryd.",
       "category": "Basic Phrases",
       "generated_at": "2026-12-10T00:32:47.261383"
+    },
+    {
+      "english": "Inhale slowly, and soften your mind.",
+      "welsh": "Anadlwch yn araf, a meddalwch eich meddwl.",
+      "transliteration": "Anadlwch yn araf, a meddalwch eich meddwl.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-10T10:10:44.426523"
+    },
+    {
+      "english": "Exhale fully, letting go of tension.",
+      "welsh": "Exhale’n llawn, gan ollwng y tensiwn.",
+      "transliteration": "Exhale’n llawn, gan ollwng y tensiwn.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-10T10:10:44.426540"
+    },
+    {
+      "english": "Notice the air, cool on your skin.",
+      "welsh": "Sylwch ar yr aer, yn oer ar eich croen.",
+      "transliteration": "Sylwch ar yr aer, yn oer ar eich croen.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-10T10:10:44.426541"
     }
   ],
-  "last_updated": "2026-12-10T00:32:47.261384"
+  "last_updated": "2026-12-10T10:10:44.426543"
 }
