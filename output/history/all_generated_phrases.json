@@ -27299,7 +27299,28 @@
       "transliteration": "Gadewch chwerthin i mewn, mae'n lleddfu dyddiau trwm.",
       "category": "Wisdom",
       "generated_at": "2026-12-09T15:57:37.600665"
+    },
+    {
+      "english": "Please, take a seat, here.",
+      "welsh": "Os gwelwch yn dda, cymerwch sedd, yma.",
+      "transliteration": "Os gwelwch yn dda, cymerwch sedd, yma.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-10T00:32:47.261364"
+    },
+    {
+      "english": "Diolch, that really helped me today.",
+      "welsh": "Diolch, fe helpodd fi’n fawr heddiw.",
+      "transliteration": "Diolch, fe helpodd fi’n fawr heddiw.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-10T00:32:47.261382"
+    },
+    {
+      "english": "Sorry, I didn’t mean to interrupt.",
+      "welsh": "Ymddiheuraf, doeddwn i ddim yn ceisio ymyrryd.",
+      "transliteration": "Ymddiheuraf, doeddwn i ddim yn ceisio ymyrryd.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-10T00:32:47.261383"
     }
   ],
-  "last_updated": "2026-12-09T15:57:37.600667"
+  "last_updated": "2026-12-10T00:32:47.261384"
 }
