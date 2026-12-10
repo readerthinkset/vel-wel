@@ -27341,7 +27341,28 @@
       "transliteration": "Sylwch ar yr aer, yn oer ar eich croen.",
       "category": "Mindfulness",
       "generated_at": "2026-12-10T10:10:44.426541"
+    },
+    {
+      "english": "I get alerts on my phone.",
+      "welsh": "Rwy'n derbyn hysbysiadau ar fy ffôn.",
+      "transliteration": "Rwy'n derbyn hysbysiadau ar fy ffôn.",
+      "category": "Technology",
+      "generated_at": "2026-12-10T17:34:05.564582"
+    },
+    {
+      "english": "Please update the app for me.",
+      "welsh": "Diweddarwch yr app i mi, os gwelwch yn dda.",
+      "transliteration": "Diweddarwch yr app i mi, os gwelwch yn dda.",
+      "category": "Technology",
+      "generated_at": "2026-12-10T17:34:05.564596"
+    },
+    {
+      "english": "The Wi‑Fi here is painfully slow.",
+      "welsh": "Mae'r Wi‑Fi yma'n rhy araf.",
+      "transliteration": "Mae'r Wi‑Fi yma'n rhy araf.",
+      "category": "Technology",
+      "generated_at": "2026-12-10T17:34:05.564598"
     }
   ],
-  "last_updated": "2026-12-10T10:10:44.426543"
+  "last_updated": "2026-12-10T17:34:05.564600"
 }
