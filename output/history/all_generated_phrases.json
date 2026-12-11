@@ -27362,7 +27362,28 @@
       "transliteration": "Mae'r Wi‑Fi yma'n rhy araf.",
       "category": "Technology",
       "generated_at": "2026-12-10T17:34:05.564598"
+    },
+    {
+      "english": "I’d like the lamb, please.",
+      "welsh": "Hoffwn y cig oen, os gwelwch yn dda.",
+      "transliteration": "Hofwn y cig oen, os gwelwch yn dda",
+      "category": "Restaurant",
+      "generated_at": "2026-12-11T03:00:53.559702"
+    },
+    {
+      "english": "Do you have fish today?",
+      "welsh": "Oes gennych bysgod heddiw?",
+      "transliteration": "Oes gennych bysgod heddiw",
+      "category": "Restaurant",
+      "generated_at": "2026-12-11T03:00:53.559719"
+    },
+    {
+      "english": "What sauces go with this dish?",
+      "welsh": "Pa sawsiau sy’n mynd gyda’r pryd hwn?",
+      "transliteration": "Pa sawsiau sy'n mynd gyda'r pryd hwn",
+      "category": "Restaurant",
+      "generated_at": "2026-12-11T03:00:53.559721"
     }
   ],
-  "last_updated": "2026-12-10T17:34:05.564600"
+  "last_updated": "2026-12-11T03:00:53.559723"
 }
