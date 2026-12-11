@@ -27404,7 +27404,28 @@
       "transliteration": "Parha, ceisia eto, dim pwysau",
       "category": "Courage",
       "generated_at": "2026-12-11T11:24:41.680029"
+    },
+    {
+      "english": "Excuse me, what’s the platform for this train?",
+      "welsh": "Mae ymddiheuriad, ble mae’r platfform ar gyfer y trên hwn?",
+      "transliteration": "Mae ymddiheuriad, ble mae’r platfform ar gyfer y tren hwn?",
+      "category": "Travel",
+      "generated_at": "2026-12-11T18:55:30.740218"
+    },
+    {
+      "english": "Is there a restroom, around here?",
+      "welsh": "Oes toiled gerllaw yma?",
+      "transliteration": "Oes toiled gerllaw yma?",
+      "category": "Travel",
+      "generated_at": "2026-12-11T18:55:30.740227"
+    },
+    {
+      "english": "I’d like to book a room, please.",
+      "welsh": "Hoffwn archebu ystafell, os gwelwch yn dda.",
+      "transliteration": "Hoffwn archebu ystafell, os gwelwch yn dda.",
+      "category": "Travel",
+      "generated_at": "2026-12-11T18:55:30.740229"
     }
   ],
-  "last_updated": "2026-12-11T11:24:41.680030"
+  "last_updated": "2026-12-11T18:55:30.740231"
 }
