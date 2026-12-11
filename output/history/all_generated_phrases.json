@@ -27383,7 +27383,28 @@
       "transliteration": "Pa sawsiau sy'n mynd gyda'r pryd hwn",
       "category": "Restaurant",
       "generated_at": "2026-12-11T03:00:53.559721"
+    },
+    {
+      "english": "Take a risk, say it now.",
+      "welsh": "Cymer dy risg, dywed e nawr.",
+      "transliteration": "Khimar dy risg, dywed e nawr",
+      "category": "Courage",
+      "generated_at": "2026-12-11T11:24:41.680015"
+    },
+    {
+      "english": "It’s okay, you’re learning out loud.",
+      "welsh": "Mae’n iawn, rwyt ti’n dysgu’n uchel.",
+      "transliteration": "Maen iawn, rwt ti’n dysgu’n uchel",
+      "category": "Courage",
+      "generated_at": "2026-12-11T11:24:41.680027"
+    },
+    {
+      "english": "Go on, try again, no pressure.",
+      "welsh": "Parha, ceisia eto, dim pwysau.",
+      "transliteration": "Parha, ceisia eto, dim pwysau",
+      "category": "Courage",
+      "generated_at": "2026-12-11T11:24:41.680029"
     }
   ],
-  "last_updated": "2026-12-11T03:00:53.559723"
+  "last_updated": "2026-12-11T11:24:41.680030"
 }
