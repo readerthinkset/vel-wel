@@ -27509,7 +27509,28 @@
       "transliteration": "Pan gaiffi dy sownd, cymer anadl arafach.",
       "category": "Perseverance",
       "generated_at": "2026-12-13T01:46:42.079945"
+    },
+    {
+      "english": "Ask again, slowly, you’ve got this.",
+      "welsh": "Gofynnwch eto, yn araf, rydych chi'n iawn.",
+      "transliteration": "Goh-FIN-nwch YE-to, in a-raf, rydych chi'n IAWN",
+      "category": "Education",
+      "generated_at": "2026-12-13T09:28:53.020985"
+    },
+    {
+      "english": "Say it out loud, feel confident.",
+      "welsh": "Dywedwch e'n uchel, teimlwch yn hyderus.",
+      "transliteration": "Thoo-WED-dwch ein UH-ill, teymlwch in HY-der-us",
+      "category": "Education",
+      "generated_at": "2026-12-13T09:28:53.020998"
+    },
+    {
+      "english": "Spot patterns, then make your own.",
+      "welsh": "Sylwch ar batrymau, yna crëwch eich hun.",
+      "transliteration": "Sul-lohk ar PA-tri-mau, yna KRAY-ath Eikh hun",
+      "category": "Education",
+      "generated_at": "2026-12-13T09:28:53.021000"
     }
   ],
-  "last_updated": "2026-12-13T01:46:42.079947"
+  "last_updated": "2026-12-13T09:28:53.021002"
 }
