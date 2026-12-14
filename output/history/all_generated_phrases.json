@@ -27593,7 +27593,28 @@
       "transliteration": "Mae'r cymraeg yn tyfu gyda ymarfer dyddiol",
       "category": "Inspiration",
       "generated_at": "2026-12-14T09:51:56.105007"
+    },
+    {
+      "english": "Where is the fitting room, please?",
+      "welsh": "Ble mae'r ystafell ffitio?",
+      "transliteration": "Ble mae'r ystafell ffitio?",
+      "category": "Shopping",
+      "generated_at": "2026-12-14T18:18:54.129197"
+    },
+    {
+      "english": "Do you have this in a size up?",
+      "welsh": "Oes gennych chi hwn mewn maint mwy?",
+      "transliteration": "Oes gennych chi hwn mewn maint mwy?",
+      "category": "Shopping",
+      "generated_at": "2026-12-14T18:18:54.129211"
+    },
+    {
+      "english": "How much is this jacket, exactly?",
+      "welsh": "Faint yw'r siaced hon, yn union?",
+      "transliteration": "Faint yw'r siaced hon, yn union?",
+      "category": "Shopping",
+      "generated_at": "2026-12-14T18:18:54.129212"
     }
   ],
-  "last_updated": "2026-12-14T09:51:56.105008"
+  "last_updated": "2026-12-14T18:18:54.129214"
 }
