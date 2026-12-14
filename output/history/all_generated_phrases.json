@@ -27551,7 +27551,28 @@
       "transliteration": "Ein merch, disgleirdeb bach.",
       "category": "Family Terms",
       "generated_at": "2026-12-13T16:55:53.982502"
+    },
+    {
+      "english": "I want to speak Welsh with confidence.",
+      "welsh": "Rwyf am siarad Cymraeg gyda hyder.",
+      "transliteration": "Rwyf am siarad cymraeg gyda hyder.",
+      "category": "Purpose",
+      "generated_at": "2026-12-14T01:32:43.894473"
+    },
+    {
+      "english": "I learn Welsh, one real conversation at time.",
+      "welsh": "Rwy’n dysgu Cymraeg, un sgwrs go iawn.",
+      "transliteration": "Rwy’n dysgu cymraeg, un sgwrs go iawn.",
+      "category": "Purpose",
+      "generated_at": "2026-12-14T01:32:43.894485"
+    },
+    {
+      "english": "Today, I practice Welsh, without fear.",
+      "welsh": "Heddiw, rwy’n ymarfer Cymraeg heb ofn.",
+      "transliteration": "Heddiw, rwy’n ymarfer cymraeg heb ofn.",
+      "category": "Purpose",
+      "generated_at": "2026-12-14T01:32:43.894486"
     }
   ],
-  "last_updated": "2026-12-13T16:55:53.982504"
+  "last_updated": "2026-12-14T01:32:43.894488"
 }
