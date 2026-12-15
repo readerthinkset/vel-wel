@@ -27635,7 +27635,28 @@
       "transliteration": "Gadewch i ni osod dyddiad cau clir",
       "category": "Work",
       "generated_at": "2026-12-15T07:17:25.700558"
+    },
+    {
+      "english": "Come in, make yourself at home.",
+      "welsh": "Dewch i mewn, gwnewch eich hun gartref.",
+      "transliteration": "Dewch i mewn, gwnewch eich hun gartref.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-15T15:56:47.180809"
+    },
+    {
+      "english": "I’m on my way, give me a minute.",
+      "welsh": "Rwy’n ar fy ffordd, rhowch funud i mi.",
+      "transliteration": "Rwy'n ar fy ffordd, rhowch funud i mi.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-15T15:56:47.180823"
+    },
+    {
+      "english": "I’ll call you later, after work.",
+      "welsh": "Byddaf yn eich ffonio’n hwyrach, ar ôl gwaith.",
+      "transliteration": "Byddaf yn eich ffonio’n hwyrach, ar ôl gwaith.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-15T15:56:47.180824"
     }
   ],
-  "last_updated": "2026-12-15T07:17:25.700560"
+  "last_updated": "2026-12-15T15:56:47.180826"
 }
