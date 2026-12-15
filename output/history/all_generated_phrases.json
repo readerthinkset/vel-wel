@@ -27656,7 +27656,28 @@
       "transliteration": "Byddaf yn eich ffonio’n hwyrach, ar ôl gwaith.",
       "category": "Common Expressions",
       "generated_at": "2026-12-15T15:56:47.180824"
+    },
+    {
+      "english": "Hope is with you, today and tomorrow.",
+      "welsh": "Mae gobaith gyda ti, heddiw a yfory.",
+      "transliteration": "Mae go-baith gyda ti, hed-di-w a u-fory.",
+      "category": "Hope",
+      "generated_at": "2026-12-15T22:29:07.338884"
+    },
+    {
+      "english": "You’re doing better, one moment at once.",
+      "welsh": "Rwyt ti’n gwneud yn well, un munud ar y tro.",
+      "transliteration": "Rwyt ti’n gw-neud yn well, un mu-nud ar y tro.",
+      "category": "Hope",
+      "generated_at": "2026-12-15T22:29:07.338897"
+    },
+    {
+      "english": "Even silence can feel like healing.",
+      "welsh": "Gall tawelwch deimlo fel iachâd.",
+      "transliteration": "Gall ta-welwch dei-mlo fel i-ach-ad.",
+      "category": "Hope",
+      "generated_at": "2026-12-15T22:29:07.338899"
     }
   ],
-  "last_updated": "2026-12-15T15:56:47.180826"
+  "last_updated": "2026-12-15T22:29:07.338901"
 }
