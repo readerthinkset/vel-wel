@@ -27677,7 +27677,28 @@
       "transliteration": "Gall ta-welwch dei-mlo fel i-ach-ad.",
       "category": "Hope",
       "generated_at": "2026-12-15T22:29:07.338899"
+    },
+    {
+      "english": "Breathe in slowly, then exhale.",
+      "welsh": "Anadlwch i mewn yn araf, yna anadlwch allan.",
+      "transliteration": "Anadlwch i mewn yn araf, yna anadlwch allan.",
+      "category": "Health",
+      "generated_at": "2026-12-16T04:39:46.212416"
+    },
+    {
+      "english": "Drink water now, feel refreshed.",
+      "welsh": "Yfed dŵr nawr, teimlwch yn ffres.",
+      "transliteration": "Yfed dŵr nawr, teimlwch yn ffres.",
+      "category": "Health",
+      "generated_at": "2026-12-16T04:39:46.212429"
+    },
+    {
+      "english": "Take a deep breath, just now.",
+      "welsh": "Cymerwch anadl ddofn, yn awr.",
+      "transliteration": "Cymerwch anadl ddofn, yn awr.",
+      "category": "Health",
+      "generated_at": "2026-12-16T04:39:46.212432"
     }
   ],
-  "last_updated": "2026-12-15T22:29:07.338901"
+  "last_updated": "2026-12-16T04:39:46.212434"
 }
