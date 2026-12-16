@@ -27698,7 +27698,28 @@
       "transliteration": "Cymerwch anadl ddofn, yn awr.",
       "category": "Health",
       "generated_at": "2026-12-16T04:39:46.212432"
+    },
+    {
+      "english": "You’ve got my back, always.",
+      "welsh": "Mae gen ti fy nghefn, bob amser.",
+      "transliteration": "Mayz gen ti vuh nghefn, bob amser",
+      "category": "Friendship",
+      "generated_at": "2026-12-16T09:43:21.551322"
+    },
+    {
+      "english": "Thanks for listening, it means a lot.",
+      "welsh": "Diolch am wrando, mae’n golygu llawer.",
+      "transliteration": "Diolch am wrando, maein golygu llawer",
+      "category": "Friendship",
+      "generated_at": "2026-12-16T09:43:21.551337"
+    },
+    {
+      "english": "I can be myself with you.",
+      "welsh": "Gallaf fod yn fy hun gyda ti.",
+      "transliteration": "Gallaf fod yn vhi hun gyda ti",
+      "category": "Friendship",
+      "generated_at": "2026-12-16T09:43:21.551339"
     }
   ],
-  "last_updated": "2026-12-16T04:39:46.212434"
+  "last_updated": "2026-12-16T09:43:21.551341"
 }
