@@ -27782,7 +27782,28 @@
       "transliteration": "Croeswch y bont, cadwch eich cyflymder.",
       "category": "Directions",
       "generated_at": "2026-12-17T02:03:20.001377"
+    },
+    {
+      "english": "One key, unlocks my front door.",
+      "welsh": "Un allwedd, yn agor fy nghoft blaen.",
+      "transliteration": "Un allwedd, yn agor fy nghoft blaen.",
+      "category": "Numbers",
+      "generated_at": "2026-12-17T09:07:25.628114"
+    },
+    {
+      "english": "Two cups, waiting for my tea.",
+      "welsh": "Dau gwpan, yn aros am fy nthe.",
+      "transliteration": "Dau gwpan, yn aros am fy nthe.",
+      "category": "Numbers",
+      "generated_at": "2026-12-17T09:07:25.628127"
+    },
+    {
+      "english": "Three lamps, glowing softly in the hallway.",
+      "welsh": "Tri lamp, yn disgleirio'n feddal yn y coridor.",
+      "transliteration": "Tri lamp, yn disgleirio'n feddal yn y coridor.",
+      "category": "Numbers",
+      "generated_at": "2026-12-17T09:07:25.628129"
     }
   ],
-  "last_updated": "2026-12-17T02:03:20.001379"
+  "last_updated": "2026-12-17T09:07:25.628131"
 }
