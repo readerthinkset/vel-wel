@@ -27803,7 +27803,28 @@
       "transliteration": "Tri lamp, yn disgleirio'n feddal yn y coridor.",
       "category": "Numbers",
       "generated_at": "2026-12-17T09:07:25.628129"
+    },
+    {
+      "english": "You’ve got this, try again now.",
+      "welsh": "Mae gen ti hyn, ceisia eto nawr.",
+      "transliteration": "Mae gen ti hyn, ceisia eto nawr.",
+      "category": "Growth",
+      "generated_at": "2026-12-17T16:14:09.202725"
+    },
+    {
+      "english": "Make it yours, use it today.",
+      "welsh": "Gwna hi’n eiddo i ti, defnyddia heddiw.",
+      "transliteration": "Gwna hi’n eiddoi ti, defnyddia heddiw.",
+      "category": "Growth",
+      "generated_at": "2026-12-17T16:14:09.202741"
+    },
+    {
+      "english": "Smile while you practice, it helps.",
+      "welsh": "Gwên wrth ymarfer, mae’n helpu.",
+      "transliteration": "Gwên wrth ymarfer, mae’n helpu.",
+      "category": "Growth",
+      "generated_at": "2026-12-17T16:14:09.202743"
     }
   ],
-  "last_updated": "2026-12-17T09:07:25.628131"
+  "last_updated": "2026-12-17T16:14:09.202745"
 }
