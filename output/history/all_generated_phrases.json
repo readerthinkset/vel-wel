@@ -27761,7 +27761,28 @@
       "transliteration": "Mae heddiw’n teimlo’n ysgafn, fel awyr iach.",
       "category": "Joy",
       "generated_at": "2026-12-16T19:46:15.062665"
+    },
+    {
+      "english": "Go up the stairs, nice and steady.",
+      "welsh": "Ewch i fyny'r grisiau, yn araf ac yn sicr.",
+      "transliteration": "Eiwch i fyny'r grisiau, yn araf ac yn sicr.",
+      "category": "Directions",
+      "generated_at": "2026-12-17T02:03:20.001364"
+    },
+    {
+      "english": "Head toward the door, then turn.",
+      "welsh": "Ewch tuag at y drws, yna troi.",
+      "transliteration": "Ewch tuag at y drws, yna troi.",
+      "category": "Directions",
+      "generated_at": "2026-12-17T02:03:20.001375"
+    },
+    {
+      "english": "Cross the bridge, keep your pace.",
+      "welsh": "Croeswch y bont, cadwch eich cyflymder.",
+      "transliteration": "Croeswch y bont, cadwch eich cyflymder.",
+      "category": "Directions",
+      "generated_at": "2026-12-17T02:03:20.001377"
     }
   ],
-  "last_updated": "2026-12-16T19:46:15.062667"
+  "last_updated": "2026-12-17T02:03:20.001379"
 }
