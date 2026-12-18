@@ -27824,7 +27824,28 @@
       "transliteration": "Gwên wrth ymarfer, mae’n helpu.",
       "category": "Growth",
       "generated_at": "2026-12-17T16:14:09.202743"
+    },
+    {
+      "english": "I track spending, so surprises stay small.",
+      "welsh": "Rwy'n olrhain gwariant, fel nad oes syndod mawr.",
+      "transliteration": "Rwy'n olrhain gwariant, fel nad oes syndod mawr",
+      "category": "Finance",
+      "generated_at": "2026-12-18T01:14:06.363667"
+    },
+    {
+      "english": "Let's review my budget, then adjust gently.",
+      "welsh": "Gad i ni adolygu fy nghyllideb, ac addasu'n ysgafn.",
+      "transliteration": "Gad i ni adolygu fy nghyllideb, ac addasu'n ysgafn",
+      "category": "Finance",
+      "generated_at": "2026-12-18T01:14:06.363679"
+    },
+    {
+      "english": "That bank fee, I can't ignore it.",
+      "welsh": "Mae'r ffi banc honno, dw i ddim yn gallu'i hanwybyddu.",
+      "transliteration": "Mae'r ffi banc honno, dw i ddim yn gallu'i hanwybyddu",
+      "category": "Finance",
+      "generated_at": "2026-12-18T01:14:06.363681"
     }
   ],
-  "last_updated": "2026-12-17T16:14:09.202745"
+  "last_updated": "2026-12-18T01:14:06.363682"
 }
