@@ -27887,7 +27887,28 @@
       "transliteration": "Newi-diwch eich pwys-au, me-dalwch eich i-stum",
       "category": "Balance",
       "generated_at": "2026-12-18T16:03:01.328382"
+    },
+    {
+      "english": "My throat feels tight when I swallow.",
+      "welsh": "Mae fy ngwddf yn teimlo'n dynn wrth lyncu.",
+      "transliteration": "May-eh vur gwthf een teimlo'n dynn wrth lyn-kyoo",
+      "category": "Body Parts",
+      "generated_at": "2026-12-19T01:01:24.772414"
+    },
+    {
+      "english": "My ear hurts, I think it’s infected.",
+      "welsh": "Mae fy nghlust yn brifo, dwi’n siŵr.",
+      "transliteration": "May-eh vur khleist enn bri-vo, dee-wee'n siwr",
+      "category": "Body Parts",
+      "generated_at": "2026-12-19T01:01:24.772426"
+    },
+    {
+      "english": "My jaw aches after that hard chew.",
+      "welsh": "Mae fy ên yn brifo ar ôl cnoi caled.",
+      "transliteration": "May-eh vur en yn bri-vo ar ôl koyee ka-led",
+      "category": "Body Parts",
+      "generated_at": "2026-12-19T01:01:24.772428"
     }
   ],
-  "last_updated": "2026-12-18T16:03:01.328384"
+  "last_updated": "2026-12-19T01:01:24.772430"
 }
