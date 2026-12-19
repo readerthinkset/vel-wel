@@ -27929,7 +27929,28 @@
       "transliteration": "Dywedwch e eto, mae gennych chi.",
       "category": "Motivation",
       "generated_at": "2026-12-19T08:50:11.497890"
+    },
+    {
+      "english": "I think it’s this way, actually.",
+      "welsh": "Rwy’n meddwl mai yma, ynte.",
+      "transliteration": "Rwy'n meddwl mai yma, ynte.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-19T15:20:41.774313"
+    },
+    {
+      "english": "Could I have the bill, please?",
+      "welsh": "A gaf i’r bil, os gwelwch?",
+      "transliteration": "A gaf i’r bil, os gwelwch?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-19T15:20:41.774326"
+    },
+    {
+      "english": "I’m looking for this shop, sorry.",
+      "welsh": "Rwy’n chwilio am y siop yma, sori.",
+      "transliteration": "Rwy'n chwilio am y siop yma, sori.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-19T15:20:41.774328"
     }
   ],
-  "last_updated": "2026-12-19T08:50:11.497892"
+  "last_updated": "2026-12-19T15:20:41.774330"
 }
