@@ -27992,7 +27992,28 @@
       "transliteration": "Mae vy mweni’n TEHimL-in ysgafnach, ry-sut",
       "category": "Feelings",
       "generated_at": "2026-12-20T08:56:04.117217"
+    },
+    {
+      "english": "Help, I’ve been attacked, please.",
+      "welsh": "Help, ymosodwyd arna i, os gwelwch yn dda.",
+      "transliteration": "Help, ymosodwyd arnai, os gwelwch yn dda.",
+      "category": "Emergency",
+      "generated_at": "2026-12-20T15:31:54.806233"
+    },
+    {
+      "english": "Someone call for help, right now.",
+      "welsh": "Rhywun galwch am help, nawr.",
+      "transliteration": "Rhywun galwch am help, nawr.",
+      "category": "Emergency",
+      "generated_at": "2026-12-20T15:31:54.806247"
+    },
+    {
+      "english": "Are you okay? Please answer me.",
+      "welsh": "Wyt ti’n iawn? Ateba fi, os gwelwch.",
+      "transliteration": "Wyt ti’n iawn? Ateba fi, os gwelwch.",
+      "category": "Emergency",
+      "generated_at": "2026-12-20T15:31:54.806249"
     }
   ],
-  "last_updated": "2026-12-20T08:56:04.117219"
+  "last_updated": "2026-12-20T15:31:54.806250"
 }
