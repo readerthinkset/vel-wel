@@ -27950,7 +27950,28 @@
       "transliteration": "Rwy'n chwilio am y siop yma, sori.",
       "category": "Basic Phrases",
       "generated_at": "2026-12-19T15:20:41.774328"
+    },
+    {
+      "english": "Thank you for being so patient.",
+      "welsh": "Diolch am fod mor amyneddgar.",
+      "transliteration": "Diolch am bod mor amyneddgar",
+      "category": "Gratitude",
+      "generated_at": "2026-12-20T00:28:28.652896"
+    },
+    {
+      "english": "I’m grateful for your gentle support.",
+      "welsh": "Rwy’n ddiolch am dy gefnogaeth dyner.",
+      "transliteration": "Rhwy’n diolch am dy gefnogaeth dyner",
+      "category": "Gratitude",
+      "generated_at": "2026-12-20T00:28:28.652918"
+    },
+    {
+      "english": "You made my day feel lighter.",
+      "welsh": "Fe wnaethoch chi wneud fy niwrnod yn ysgafnach.",
+      "transliteration": "Fe wnaethoch chi wneud fy niwrnod yn ysgafnach",
+      "category": "Gratitude",
+      "generated_at": "2026-12-20T00:28:28.652919"
     }
   ],
-  "last_updated": "2026-12-19T15:20:41.774330"
+  "last_updated": "2026-12-20T00:28:28.652921"
 }
