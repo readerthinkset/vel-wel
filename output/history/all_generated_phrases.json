@@ -28013,7 +28013,28 @@
       "transliteration": "Wyt ti’n iawn? Ateba fi, os gwelwch.",
       "category": "Emergency",
       "generated_at": "2026-12-20T15:31:54.806249"
+    },
+    {
+      "english": "I need clean socks for today.",
+      "welsh": "Mae angen sanau glân arnaf heddiw.",
+      "transliteration": "Mae angen sanau glân arnaf heddiw.",
+      "category": "Clothes",
+      "generated_at": "2026-12-21T00:55:25.689227"
+    },
+    {
+      "english": "That shirt feels too tight, sorry.",
+      "welsh": "Mae'r crys yna'n teimlo'n rhy dynn, sori.",
+      "transliteration": "Mae'r crys yna'n teimlo'n rhy dynn, sori.",
+      "category": "Clothes",
+      "generated_at": "2026-12-21T00:55:25.689242"
+    },
+    {
+      "english": "Can I try this dress on?",
+      "welsh": "A gaf i roi'r ffrog hon ymlaen?",
+      "transliteration": "A gaf i roi'r ffrog hon ymlaen?",
+      "category": "Clothes",
+      "generated_at": "2026-12-21T00:55:25.689243"
     }
   ],
-  "last_updated": "2026-12-20T15:31:54.806250"
+  "last_updated": "2026-12-21T00:55:25.689245"
 }
