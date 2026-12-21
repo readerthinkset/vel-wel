@@ -28034,7 +28034,28 @@
       "transliteration": "A gaf i roi'r ffrog hon ymlaen?",
       "category": "Clothes",
       "generated_at": "2026-12-21T00:55:25.689243"
+    },
+    {
+      "english": "I let go, and I feel lighter.",
+      "welsh": "Rwy’n gadael i fynd, ac rwy’n teimlo’n ysgafnach.",
+      "transliteration": "R-wai’n gadael i fynd, ac r-wai’n teimlo’n ysgafnach.",
+      "category": "Happiness",
+      "generated_at": "2026-12-21T09:58:23.110260"
+    },
+    {
+      "english": "You made me smile, thank you.",
+      "welsh": "Gwnaethost ti i mi wenu, diolch.",
+      "transliteration": "Gwaith-ost tii mi weni, diolch.",
+      "category": "Happiness",
+      "generated_at": "2026-12-21T09:58:23.110274"
+    },
+    {
+      "english": "Quiet moments, peace settles in me.",
+      "welsh": "Munudau tawel, mae heddwch yn ymgartrefu.",
+      "transliteration": "Munudau tawel, mae heddwch yn ymgartrefu.",
+      "category": "Happiness",
+      "generated_at": "2026-12-21T09:58:23.110276"
     }
   ],
-  "last_updated": "2026-12-21T00:55:25.689245"
+  "last_updated": "2026-12-21T09:58:23.110278"
 }
