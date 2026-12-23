@@ -28181,7 +28181,28 @@
       "transliteration": "Beth yw’r deunydd, a sut mae’n teimlo",
       "category": "Shopping",
       "generated_at": "2026-12-23T09:26:40.446722"
+    },
+    {
+      "english": "Let’s book a table for dinner, please.",
+      "welsh": "Gawn ni fwrdd i ginio, os gwelwch yn dda.",
+      "transliteration": "Gawn ni fwrdd i ginio, os gwelwch yn dda.",
+      "category": "Holidays",
+      "generated_at": "2026-12-23T17:00:15.021846"
+    },
+    {
+      "english": "Could we catch the bus to town?",
+      "welsh": "A allwn ni fynd â’r bws i’r dref?",
+      "transliteration": "A allwn ni fynd â’r bws i’r dref?",
+      "category": "Holidays",
+      "generated_at": "2026-12-23T17:00:15.021861"
+    },
+    {
+      "english": "We’ll stroll along the quay after tea.",
+      "welsh": "Byddwn ni’n cerdded ar hyd y cei ar ôl te.",
+      "transliteration": "Byddwn ni’n cerdded ar hyd y cei ar ôl te.",
+      "category": "Holidays",
+      "generated_at": "2026-12-23T17:00:15.021862"
     }
   ],
-  "last_updated": "2026-12-23T09:26:40.446725"
+  "last_updated": "2026-12-23T17:00:15.021864"
 }
