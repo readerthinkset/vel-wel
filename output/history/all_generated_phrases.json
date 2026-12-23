@@ -28160,7 +28160,28 @@
       "transliteration": "RHoywch ging, hyd yn oed os mae'n LANASt",
       "category": "Education",
       "generated_at": "2026-12-23T01:58:30.689886"
+    },
+    {
+      "english": "I’m looking for a gift, please.",
+      "welsh": "Dw i’n chwilio am anrheg, os gwelwch.",
+      "transliteration": "Dwi’n chwilio am anrheg, os gwelwch",
+      "category": "Shopping",
+      "generated_at": "2026-12-23T09:26:40.446707"
+    },
+    {
+      "english": "Do you have this in small sizes?",
+      "welsh": "Ydych chi’n cael hwn mewn meintiau bach?",
+      "transliteration": "Ydych chi’n cael hwn mewn meintiau bach",
+      "category": "Shopping",
+      "generated_at": "2026-12-23T09:26:40.446720"
+    },
+    {
+      "english": "What’s the material, and the feel like?",
+      "welsh": "Beth yw’r deunydd, a sut mae’n teimlo?",
+      "transliteration": "Beth yw’r deunydd, a sut mae’n teimlo",
+      "category": "Shopping",
+      "generated_at": "2026-12-23T09:26:40.446722"
     }
   ],
-  "last_updated": "2026-12-23T01:58:30.689888"
+  "last_updated": "2026-12-23T09:26:40.446725"
 }
