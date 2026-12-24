@@ -28223,7 +28223,28 @@
       "transliteration": "Teimla'r gadair oddi tanoch chi.",
       "category": "Mindfulness",
       "generated_at": "2026-12-24T02:14:48.568580"
+    },
+    {
+      "english": "Ask me in Welsh, I'll try.",
+      "welsh": "Gofynna i fi yn Gymraeg, fe geisiaf.",
+      "transliteration": "Gofynnai fi yn Gymraeg, fe geisiaf",
+      "category": "Purpose",
+      "generated_at": "2026-12-24T09:43:07.043517"
+    },
+    {
+      "english": "I’m learning Welsh, please speak slowly.",
+      "welsh": "Rwy’n dysgu Cymraeg, siaradwch yn araf, os gwelwch yn dda.",
+      "transliteration": "Ry’n dysgu cymraeg, siaradwch yn araf, os gwelwch yn dda",
+      "category": "Purpose",
+      "generated_at": "2026-12-24T09:43:07.043536"
+    },
+    {
+      "english": "Let’s chat, just a little in Welsh.",
+      "welsh": "Gawn ni sgwrsio, ychydig yn Gymraeg.",
+      "transliteration": "Gawn ni sgwrsio, ychydig yn Gymraeg",
+      "category": "Purpose",
+      "generated_at": "2026-12-24T09:43:07.043537"
     }
   ],
-  "last_updated": "2026-12-24T02:14:48.568582"
+  "last_updated": "2026-12-24T09:43:07.043541"
 }
