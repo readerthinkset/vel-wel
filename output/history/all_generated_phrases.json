@@ -28286,7 +28286,28 @@
       "transliteration": "Mae hynny'n dod drwodd, daliwch i fynd yn dyner.",
       "category": "Confidence",
       "generated_at": "2026-12-25T02:10:49.163611"
+    },
+    {
+      "english": "Taste the bara brith, with tea.",
+      "welsh": "Blaswch y bara brith, gyda the.",
+      "transliteration": "Blaswch y bara brit, gyda the",
+      "category": "Culture",
+      "generated_at": "2026-12-25T09:44:40.414137"
+    },
+    {
+      "english": "Let the hymn lift your heart.",
+      "welsh": "Gadewch i'r em godi'ch calon.",
+      "transliteration": "Gadewch i'r em godi'ch calon",
+      "category": "Culture",
+      "generated_at": "2026-12-25T09:44:40.414150"
+    },
+    {
+      "english": "Walk the shoreline, feel the wind.",
+      "welsh": "Cerddwch ar hyd y glannau, teimlwch y gwynt.",
+      "transliteration": "Cerddwch ar hyd y glannau, teimlwch y gwynt",
+      "category": "Culture",
+      "generated_at": "2026-12-25T09:44:40.414152"
     }
   ],
-  "last_updated": "2026-12-25T02:10:49.163613"
+  "last_updated": "2026-12-25T09:44:40.414154"
 }
