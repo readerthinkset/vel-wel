@@ -28307,7 +28307,28 @@
       "transliteration": "Cerddwch ar hyd y glannau, teimlwch y gwynt",
       "category": "Culture",
       "generated_at": "2026-12-25T09:44:40.414152"
+    },
+    {
+      "english": "I’ll start with the starters, please.",
+      "welsh": "Dw i eisiau dechrau gyda'r cyrsiau, os gwelwch yn dda.",
+      "transliteration": "Dwi eisiau dechrau gyda'r cwrsiau, os gwelwch yn dda.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-25T17:00:26.121061"
+    },
+    {
+      "english": "Could we get the bill, please?",
+      "welsh": "A allwn ni gael y bil, os gwelwch yn dda?",
+      "transliteration": "A allwn ni gael y bil, os gwelwch yn dda?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-25T17:00:26.121075"
+    },
+    {
+      "english": "Is there something less spicy for me?",
+      "welsh": "Oes yna rywbeth llai sbeislyd i mi?",
+      "transliteration": "Oes yna rywbeth llai sbeislyd i mi?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-25T17:00:26.121076"
     }
   ],
-  "last_updated": "2026-12-25T09:44:40.414154"
+  "last_updated": "2026-12-25T17:00:26.121078"
 }
