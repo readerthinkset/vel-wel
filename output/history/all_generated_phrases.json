@@ -28328,7 +28328,28 @@
       "transliteration": "Oes yna rywbeth llai sbeislyd i mi?",
       "category": "Restaurant",
       "generated_at": "2026-12-25T17:00:26.121076"
+    },
+    {
+      "english": "Walk to the bus stop, then wait.",
+      "welsh": "Cerddwch i'r orsaf bws, yna arhoswch.",
+      "transliteration": "Cerddwch i'r orsaf bws, yna arhoswch.",
+      "category": "Directions",
+      "generated_at": "2026-12-26T02:02:45.485649"
+    },
+    {
+      "english": "Go to the corner, turn around carefully.",
+      "welsh": "Ewch i'r gornel, trowch o gwmpas yn ofalus.",
+      "transliteration": "Ewch i'r gornel, trowch o gwmpas yn ofalus.",
+      "category": "Directions",
+      "generated_at": "2026-12-26T02:02:45.485665"
+    },
+    {
+      "english": "Take the next right, and keep calm.",
+      "welsh": "Cymerwch y dde nesaf, a daliwch yn dawel.",
+      "transliteration": "Cymerwch y dde nesaf, a daliwch yn dawel.",
+      "category": "Directions",
+      "generated_at": "2026-12-26T02:02:45.485667"
     }
   ],
-  "last_updated": "2026-12-25T17:00:26.121078"
+  "last_updated": "2026-12-26T02:02:45.485669"
 }
