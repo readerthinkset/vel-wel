@@ -28349,7 +28349,28 @@
       "transliteration": "Cymerwch y dde nesaf, a daliwch yn dawel.",
       "category": "Directions",
       "generated_at": "2026-12-26T02:02:45.485667"
+    },
+    {
+      "english": "Hope finds you, when you need it.",
+      "welsh": "Mae gobaith yn eich cyrraedd, pan fyddwch ei angen.",
+      "transliteration": "May guh-boy-th yn eich keer-ded, pan fydd-oh chih ee angen",
+      "category": "Hope",
+      "generated_at": "2026-12-26T09:18:19.384275"
+    },
+    {
+      "english": "You’ll get through this, step by step.",
+      "welsh": "Byddwch yn ei orffen, cam wrth gam.",
+      "transliteration": "Bydd-oh chih n eh or-fin, cam wrth cam",
+      "category": "Hope",
+      "generated_at": "2026-12-26T09:18:19.384290"
+    },
+    {
+      "english": "Take comfort, things will shift.",
+      "welsh": "Cymerwch gysur, bydd popeth yn newid.",
+      "transliteration": "Kym-er-cho kə-sur, bydd pop-eth yn nywyd",
+      "category": "Hope",
+      "generated_at": "2026-12-26T09:18:19.384291"
     }
   ],
-  "last_updated": "2026-12-26T02:02:45.485669"
+  "last_updated": "2026-12-26T09:18:19.384293"
 }
