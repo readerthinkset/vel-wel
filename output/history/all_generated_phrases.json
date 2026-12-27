@@ -28391,7 +28391,28 @@
       "transliteration": "Dw i'n caru dy wefus, cwrel llachar.",
       "category": "Colors",
       "generated_at": "2026-12-26T16:00:13.563167"
+    },
+    {
+      "english": "Great, say that slowly and clearly.",
+      "welsh": "Da iawn, dywed hynny'n araf ac yn glir.",
+      "transliteration": "Da iawn, dywed hynny'n araf ac yn glir",
+      "category": "Success",
+      "generated_at": "2026-12-27T01:11:53.451337"
+    },
+    {
+      "english": "Nice, keep going, you're doing well.",
+      "welsh": "Da iawn, daliwch ati, rydych chi'n gwneud yn dda.",
+      "transliteration": "Da iawn, daliwch ati, rydych chi'n gwneud yn dda",
+      "category": "Success",
+      "generated_at": "2026-12-27T01:11:53.451349"
+    },
+    {
+      "english": "Good job, that’s a smooth sentence.",
+      "welsh": "Da iawn, mae hwnnw'n frawddeg esmwyth.",
+      "transliteration": "Da iawn, mae hwnnw'n frawddeg esmwyth",
+      "category": "Success",
+      "generated_at": "2026-12-27T01:11:53.451350"
     }
   ],
-  "last_updated": "2026-12-26T16:00:13.563170"
+  "last_updated": "2026-12-27T01:11:53.451352"
 }
