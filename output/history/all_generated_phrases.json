@@ -28433,7 +28433,28 @@
       "transliteration": "Ymddirieda ynof, fe wnawn ni hyn.",
       "category": "Relationships",
       "generated_at": "2026-12-27T09:42:40.108127"
+    },
+    {
+      "english": "My sister, always makes me laugh.",
+      "welsh": "Fy chwaer, bob amser yn fy ngwneud i chwerthin.",
+      "transliteration": "Fi chwaer, bob amser yn fy ngwneud i chwerthin.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-27T16:46:54.008708"
+    },
+    {
+      "english": "Your father, kind and quietly strong.",
+      "welsh": "Eich tad, caredig a chryf yn dawel.",
+      "transliteration": "Eich tad, caredig a chryf yn dawel.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-27T16:46:54.008725"
+    },
+    {
+      "english": "My mother, the heart of every home.",
+      "welsh": "Fy mam, calon pob cartref.",
+      "transliteration": "Fi mam, calon pob cartref.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-27T16:46:54.008726"
     }
   ],
-  "last_updated": "2026-12-27T09:42:40.108131"
+  "last_updated": "2026-12-27T16:46:54.008728"
 }
