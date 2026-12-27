@@ -28412,7 +28412,28 @@
       "transliteration": "Da iawn, mae hwnnw'n frawddeg esmwyth",
       "category": "Success",
       "generated_at": "2026-12-27T01:11:53.451350"
+    },
+    {
+      "english": "I’m listening, tell me everything.",
+      "welsh": "Rwy’n gwrando, dywed popeth wrtha i.",
+      "transliteration": "Rwy’n gwrando, dywed popeth wrthai.",
+      "category": "Relationships",
+      "generated_at": "2026-12-27T09:42:40.108103"
+    },
+    {
+      "english": "I’m right here, you’re not alone.",
+      "welsh": "Rwy’n fan hyn, ti ddim ar dy ben.",
+      "transliteration": "Rwy’n fan hyn, ti ddim ar dy ben.",
+      "category": "Relationships",
+      "generated_at": "2026-12-27T09:42:40.108123"
+    },
+    {
+      "english": "Trust me, we’ll get through this.",
+      "welsh": "Ymddirieda ynof, fe wnawn ni hyn.",
+      "transliteration": "Ymddirieda ynof, fe wnawn ni hyn.",
+      "category": "Relationships",
+      "generated_at": "2026-12-27T09:42:40.108127"
     }
   ],
-  "last_updated": "2026-12-27T01:11:53.451352"
+  "last_updated": "2026-12-27T09:42:40.108131"
 }
