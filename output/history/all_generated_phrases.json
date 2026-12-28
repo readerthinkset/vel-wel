@@ -28475,7 +28475,28 @@
       "transliteration": "Mewn pryd, mae’r tren yn gyrraedd",
       "category": "Time",
       "generated_at": "2026-12-28T01:57:25.404752"
+    },
+    {
+      "english": "I hear joy, in everything today.",
+      "welsh": "Rwy'n clywed llawenydd, ym mhopeth heddiw.",
+      "transliteration": "Rwy'n clywed llawenydd, ym mhopeth heddiw",
+      "category": "Joy",
+      "generated_at": "2026-12-28T10:42:42.559460"
+    },
+    {
+      "english": "My heart is smiling, just now.",
+      "welsh": "Mae fy nghalon yn gwenu, yn awr.",
+      "transliteration": "Mae fy nghalon yn gwenu, yn awr",
+      "category": "Joy",
+      "generated_at": "2026-12-28T10:42:42.559472"
+    },
+    {
+      "english": "Good news, and I feel lighter.",
+      "welsh": "Newyddion da, a dw i'n teimlo'n ysgafnach.",
+      "transliteration": "Newyddion da, a dw i'n teimlo'n ysgafnach",
+      "category": "Joy",
+      "generated_at": "2026-12-28T10:42:42.559473"
     }
   ],
-  "last_updated": "2026-12-28T01:57:25.404754"
+  "last_updated": "2026-12-28T10:42:42.559475"
 }
