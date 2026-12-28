@@ -28496,7 +28496,28 @@
       "transliteration": "Newyddion da, a dw i'n teimlo'n ysgafnach",
       "category": "Joy",
       "generated_at": "2026-12-28T10:42:42.559473"
+    },
+    {
+      "english": "A tall heron stands, watching the water.",
+      "welsh": "Mae arswyd hir yn sefyll, yn gwylio'r dŵr.",
+      "transliteration": "May arz-wyd hir yn sefyll, yn gwylio'r dŵr",
+      "category": "Animals",
+      "generated_at": "2026-12-28T20:34:46.328932"
+    },
+    {
+      "english": "A white owl glides silently through the night.",
+      "welsh": "Mae tylluan wen yn llithro'n dawel drwy'r nos.",
+      "transliteration": "May tylluan wen yn llithro'n daw el drwy'r nos",
+      "category": "Animals",
+      "generated_at": "2026-12-28T20:34:46.328946"
+    },
+    {
+      "english": "The bold peacock fans out its feathers.",
+      "welsh": "Mae pâr o peunod yn ymffrostio, yn ymledu ei blu.",
+      "transliteration": "May par o pheunod yn ymffrostio, yn ymledu ei blu",
+      "category": "Animals",
+      "generated_at": "2026-12-28T20:34:46.328948"
     }
   ],
-  "last_updated": "2026-12-28T10:42:42.559475"
+  "last_updated": "2026-12-28T20:34:46.328950"
 }
