@@ -28454,7 +28454,28 @@
       "transliteration": "Fi mam, calon pob cartref.",
       "category": "Family Terms",
       "generated_at": "2026-12-27T16:46:54.008726"
+    },
+    {
+      "english": "Early morning, everything feels fresh.",
+      "welsh": "Bore cynnar, mae popeth yn teimlo'n ffres.",
+      "transliteration": "Bor-eh cynnar, mae popeth yn teimlo'n ffrehs",
+      "category": "Time",
+      "generated_at": "2026-12-28T01:57:25.404738"
+    },
+    {
+      "english": "Let’s pause, just for a second.",
+      "welsh": "Gawn ni oedi, am eiliad yn unig.",
+      "transliteration": "Gawn ni oedi, am ehliad yn unig",
+      "category": "Time",
+      "generated_at": "2026-12-28T01:57:25.404750"
+    },
+    {
+      "english": "Right on time, the train arrives.",
+      "welsh": "Mewn pryd, mae’r trên yn cyrraedd.",
+      "transliteration": "Mewn pryd, mae’r tren yn gyrraedd",
+      "category": "Time",
+      "generated_at": "2026-12-28T01:57:25.404752"
     }
   ],
-  "last_updated": "2026-12-27T16:46:54.008728"
+  "last_updated": "2026-12-28T01:57:25.404754"
 }
