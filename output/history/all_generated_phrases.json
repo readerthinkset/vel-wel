@@ -28559,7 +28559,28 @@
       "transliteration": "Fe af i'r cam nesaf, diolch.",
       "category": "Work",
       "generated_at": "2026-12-29T10:19:47.882261"
+    },
+    {
+      "english": "Hello, I’m so glad you’re here.",
+      "welsh": "Helo, rydw i mor falch dy fod yma.",
+      "transliteration": "Hey-lo, rwy'n mor falch dy fod yma",
+      "category": "Greetings",
+      "generated_at": "2026-12-29T17:41:03.942251"
+    },
+    {
+      "english": "Hi there, come on in—make yourself comfortable.",
+      "welsh": "Helo yno, ewch i mewn—gwnewch eich hun gartref.",
+      "transliteration": "Helo y-no, eich i mewn—gwneud eich hun gartref",
+      "category": "Greetings",
+      "generated_at": "2026-12-29T17:41:03.942263"
+    },
+    {
+      "english": "Welcome, it’s nice to meet you today.",
+      "welsh": "Croeso, mae’n braf eich cwrdd heddiw.",
+      "transliteration": "Kroeso, mae'n braf eich cwrdd heddiw",
+      "category": "Greetings",
+      "generated_at": "2026-12-29T17:41:03.942265"
     }
   ],
-  "last_updated": "2026-12-29T10:19:47.882263"
+  "last_updated": "2026-12-29T17:41:03.942266"
 }
