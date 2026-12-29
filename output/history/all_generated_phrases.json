@@ -28517,7 +28517,28 @@
       "transliteration": "May par o pheunod yn ymffrostio, yn ymledu ei blu",
       "category": "Animals",
       "generated_at": "2026-12-28T20:34:46.328948"
+    },
+    {
+      "english": "Thank you, I feel really supported.",
+      "welsh": "Diolch, rwy'n teimlo fy mod yn cael cefnogaeth go iawn.",
+      "transliteration": "Dee-olch, rwy'n teimlo vee bod yn cael cefnogaeth go iawn.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-29T04:28:10.908283"
+    },
+    {
+      "english": "I appreciate you, for always showing up.",
+      "welsh": "Rwy'n gwerthfawrogi ti, am ymddangos bob amser.",
+      "transliteration": "Rwy'n gwerthfawrogi ti, am ymddangos bob amser.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-29T04:28:10.908295"
+    },
+    {
+      "english": "Thanks for hearing me out, genuinely.",
+      "welsh": "Diolch am wrando arnaf, yn wirioneddol.",
+      "transliteration": "Dee-olch am wrando arnaf, yn wirioneddol.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-29T04:28:10.908297"
     }
   ],
-  "last_updated": "2026-12-28T20:34:46.328950"
+  "last_updated": "2026-12-29T04:28:10.908299"
 }
