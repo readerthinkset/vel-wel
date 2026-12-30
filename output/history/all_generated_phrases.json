@@ -28622,7 +28622,28 @@
       "transliteration": "Nid yw fy nghyfrinair yn gweithio eto heddiw.",
       "category": "Technology",
       "generated_at": "2026-12-30T10:10:24.046610"
+    },
+    {
+      "english": "The birds quiet down, for a while.",
+      "welsh": "Mae'r adar yn tawelu, am ychydig.",
+      "transliteration": "Mayr adar yn tawelu, am ychydig",
+      "category": "Nature",
+      "generated_at": "2026-12-30T17:27:05.192227"
+    },
+    {
+      "english": "Leaves rustle, as I walk home.",
+      "welsh": "Mae dail yn rustlo, wrth i mi gerdded adref.",
+      "transliteration": "May dail yn rustlo, wrth i mi gerdded adref",
+      "category": "Nature",
+      "generated_at": "2026-12-30T17:27:05.192241"
+    },
+    {
+      "english": "I smell fresh grass after the rain.",
+      "welsh": "Rwy'n arogli glaswellt ffres ar ôl y glaw.",
+      "transliteration": "Rwy'n arogli glaswellt ffres ar ôl y glaw",
+      "category": "Nature",
+      "generated_at": "2026-12-30T17:27:05.192243"
     }
   ],
-  "last_updated": "2026-12-30T10:10:24.046611"
+  "last_updated": "2026-12-30T17:27:05.192245"
 }
