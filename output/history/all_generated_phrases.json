@@ -28580,7 +28580,28 @@
       "transliteration": "Kroeso, mae'n braf eich cwrdd heddiw",
       "category": "Greetings",
       "generated_at": "2026-12-29T17:41:03.942265"
+    },
+    {
+      "english": "You’ve got this, keep going with Welsh.",
+      "welsh": "Mae gen ti hyn, daliwch ati â Chymraeg.",
+      "transliteration": "May gen ti hyn, daliwch ati a kimraeg",
+      "category": "Motivation",
+      "generated_at": "2026-12-30T02:26:09.905935"
+    },
+    {
+      "english": "Try one more time, even today.",
+      "welsh": "Rho gynnig arall, hyd yn oed heddiw.",
+      "transliteration": "Rho cynnig arall, hyd yn oed heddiw",
+      "category": "Motivation",
+      "generated_at": "2026-12-30T02:26:09.905952"
+    },
+    {
+      "english": "Speak gently, let the words settle.",
+      "welsh": "Siarad yn feddal, gad i’r geiriau setlo.",
+      "transliteration": "Siarad yn feddal, gad i’r geiriau setlo",
+      "category": "Motivation",
+      "generated_at": "2026-12-30T02:26:09.905954"
     }
   ],
-  "last_updated": "2026-12-29T17:41:03.942266"
+  "last_updated": "2026-12-30T02:26:09.905955"
 }
