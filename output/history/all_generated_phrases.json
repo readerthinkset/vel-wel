@@ -28601,7 +28601,28 @@
       "transliteration": "Siarad yn feddal, gad i’r geiriau setlo",
       "category": "Motivation",
       "generated_at": "2026-12-30T02:26:09.905954"
+    },
+    {
+      "english": "I can’t access the site right now.",
+      "welsh": "Dydw i ddim yn gallu cyrraedd y wefan nawr.",
+      "transliteration": "Did-mi ddim yn gallu cyrraedd y wefan nawr.",
+      "category": "Technology",
+      "generated_at": "2026-12-30T10:10:24.046594"
+    },
+    {
+      "english": "Can you help me pair my headphones?",
+      "welsh": "Wyt ti’n gallu fy helpu i baru’r clustffonau?",
+      "transliteration": "Wyt ti’n gallu fy helpui bario’r clustffonau?",
+      "category": "Technology",
+      "generated_at": "2026-12-30T10:10:24.046609"
+    },
+    {
+      "english": "My password isn’t working, again today.",
+      "welsh": "Nid yw fy nghyfrinair yn gweithio eto heddiw.",
+      "transliteration": "Nid yw fy nghyfrinair yn gweithio eto heddiw.",
+      "category": "Technology",
+      "generated_at": "2026-12-30T10:10:24.046610"
     }
   ],
-  "last_updated": "2026-12-30T02:26:09.905955"
+  "last_updated": "2026-12-30T10:10:24.046611"
 }
