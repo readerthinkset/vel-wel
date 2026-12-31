@@ -28643,7 +28643,28 @@
       "transliteration": "Rwy'n arogli glaswellt ffres ar ôl y glaw",
       "category": "Nature",
       "generated_at": "2026-12-30T17:27:05.192243"
+    },
+    {
+      "english": "My worries fade, and I feel better.",
+      "welsh": "Mae fy mhryderon yn diflannu, rydw i’n teimlo’n well.",
+      "transliteration": "Mai phryderon yn diflannu, rydw i’n teimlo’n well",
+      "category": "Happiness",
+      "generated_at": "2026-12-31T02:09:26.235081"
+    },
+    {
+      "english": "I hear good news, and smile.",
+      "welsh": "Rwy’n clywed newyddion da, ac yn gwenu.",
+      "transliteration": "Rwy’n clywed newyddion da, ac yn gwenu",
+      "category": "Happiness",
+      "generated_at": "2026-12-31T02:09:26.235098"
+    },
+    {
+      "english": "A kind compliment makes my day.",
+      "welsh": "Mae clod caredig yn gwneud fy niwrnod.",
+      "transliteration": "Mae clod caredig yn gwneud fy niwrnod",
+      "category": "Happiness",
+      "generated_at": "2026-12-31T02:09:26.235100"
     }
   ],
-  "last_updated": "2026-12-30T17:27:05.192245"
+  "last_updated": "2026-12-31T02:09:26.235102"
 }
