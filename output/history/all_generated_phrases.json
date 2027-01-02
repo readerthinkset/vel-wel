@@ -28811,7 +28811,28 @@
       "transliteration": "Beth mae hyn yn ei olygu, yn Gymraeg",
       "category": "Purpose",
       "generated_at": "2027-01-02T09:48:55.022808"
+    },
+    {
+      "english": "Where is the nearest train station?",
+      "welsh": "Ble mae'r orsaf drenau agosaf?",
+      "transliteration": "Ble mae'r orsaf drenau agosaf?",
+      "category": "Travel",
+      "generated_at": "2027-01-02T16:45:03.528698"
+    },
+    {
+      "english": "How long does it take to town?",
+      "welsh": "Pa mor hir mae'n ei gymryd i'r dref?",
+      "transliteration": "Pa mor hir mae'n ei gymryd i'r dref?",
+      "category": "Travel",
+      "generated_at": "2027-01-02T16:45:03.528715"
+    },
+    {
+      "english": "Can I catch the next bus, please?",
+      "welsh": "A gaf i ffeindio'r bws nesaf, os gwelwch yn dda?",
+      "transliteration": "A gaf i ffeindio'r bws nesaf, os gwelwch yn dda?",
+      "category": "Travel",
+      "generated_at": "2027-01-02T16:45:03.528717"
     }
   ],
-  "last_updated": "2027-01-02T09:48:55.022812"
+  "last_updated": "2027-01-02T16:45:03.528719"
 }
