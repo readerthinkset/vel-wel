@@ -28790,7 +28790,28 @@
       "transliteration": "Tri ffrind yn chwerthin, mae'r calon yn ysgafnach",
       "category": "Numbers",
       "generated_at": "2027-01-02T02:26:06.778668"
+    },
+    {
+      "english": "I learn Welsh, with patience, every day.",
+      "welsh": "Rwy'n dysgu Cymraeg, gyda chymynrodd, bob dydd.",
+      "transliteration": "Ry’n dysgu cymraeg, gyda cymynrodd, bob dydd",
+      "category": "Purpose",
+      "generated_at": "2027-01-02T09:48:55.022792"
+    },
+    {
+      "english": "Please speak slower, so I follow.",
+      "welsh": "Os gwelwch yn dda, siaradwch yn arafach.",
+      "transliteration": "Os gwelwch yn dda, siaradwch yn arafach",
+      "category": "Purpose",
+      "generated_at": "2027-01-02T09:48:55.022806"
+    },
+    {
+      "english": "What does this mean, in Welsh?",
+      "welsh": "Beth mae hyn yn ei olygu, yn Gymraeg?",
+      "transliteration": "Beth mae hyn yn ei olygu, yn Gymraeg",
+      "category": "Purpose",
+      "generated_at": "2027-01-02T09:48:55.022808"
     }
   ],
-  "last_updated": "2027-01-02T02:26:06.778670"
+  "last_updated": "2027-01-02T09:48:55.022812"
 }
